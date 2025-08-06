@@ -1,0 +1,15 @@
+artifact_uri: file:///home/innobit/Desktop/work/Loan_APP/Backend/mlruns/153048470557168711/99b3c90e290b47af878c436300338d11/artifacts
+end_time: 1730884840009
+entry_point_name: ''
+experiment_id: '153048470557168711'
+lifecycle_stage: active
+run_id: 99b3c90e290b47af878c436300338d11
+run_name: sedate-ox-683
+run_uuid: 99b3c90e290b47af878c436300338d11
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1730884834668
+status: 4
+tags: []
+user_id: innobit

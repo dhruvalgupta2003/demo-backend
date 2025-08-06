@@ -1,0 +1,6 @@
+artifact_location: file:///home/innobit/Desktop/work/Loan_APP/Backend/mlruns/153048470557168711
+creation_time: 1730883664927
+experiment_id: '153048470557168711'
+last_update_time: 1730883664927
+lifecycle_stage: active
+name: business_fraud_detection_deployment_pipeline

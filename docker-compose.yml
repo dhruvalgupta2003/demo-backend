@@ -1,0 +1,36 @@
+version: '3.8'
+
+services:
+  loan-app-backend:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8001:8001"
+    depends_on:
+      redis:
+        condition: service_healthy
+    environment:
+      - BASE_DIR=/app
+    networks:
+      - loan-app-network
+  
+  redis:
+    image: redis:latest
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/var/lib/redis
+    networks:
+      - loan-app-network
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      retries: 3
+
+volumes:
+  redis_data:
+
+networks:
+  loan-app-network:
+    driver: bridge

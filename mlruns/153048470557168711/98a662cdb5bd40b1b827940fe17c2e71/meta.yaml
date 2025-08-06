@@ -1,0 +1,15 @@
+artifact_uri: file:///home/innobit/Desktop/work/Loan_APP/Backend/mlruns/153048470557168711/98a662cdb5bd40b1b827940fe17c2e71/artifacts
+end_time: 1730884142459
+entry_point_name: ''
+experiment_id: '153048470557168711'
+lifecycle_stage: active
+run_id: 98a662cdb5bd40b1b827940fe17c2e71
+run_name: trusting-flea-306
+run_uuid: 98a662cdb5bd40b1b827940fe17c2e71
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1730884123225
+status: 3
+tags: []
+user_id: innobit

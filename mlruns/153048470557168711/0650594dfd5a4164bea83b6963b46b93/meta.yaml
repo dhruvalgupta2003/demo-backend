@@ -1,0 +1,15 @@
+artifact_uri: file:///home/innobit/Desktop/work/Loan_APP/Backend/mlruns/153048470557168711/0650594dfd5a4164bea83b6963b46b93/artifacts
+end_time: 1730883934958
+entry_point_name: ''
+experiment_id: '153048470557168711'
+lifecycle_stage: active
+run_id: 0650594dfd5a4164bea83b6963b46b93
+run_name: indecisive-moth-307
+run_uuid: 0650594dfd5a4164bea83b6963b46b93
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1730883924616
+status: 3
+tags: []
+user_id: innobit
